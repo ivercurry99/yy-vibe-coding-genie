@@ -236,6 +236,39 @@ class TestCapabilityFallback:
 
 
 # ---------------------------------------------------------------------------
+# 6.5 lint：技能仓库结构校验
+# ---------------------------------------------------------------------------
+class TestLint:
+    def test_lint_passes_on_intact_repo(self) -> None:
+        # 仓库完整时 lint 应 PASS（exit 0）
+        proc = subprocess.run(
+            [sys.executable, str(SCRIPTS / "scaffold_project.py"), "lint"],
+            capture_output=True, text=True,
+        )
+        assert proc.returncode == 0, proc.stdout + proc.stderr
+        assert "PASS" in proc.stdout
+
+    def test_lint_fails_when_skill_missing(self, tmp_path: Path, monkeypatch) -> None:
+        # ROOT 指向空目录时，五个子技能全缺，lint 应 FAIL 且逐条列出
+        monkeypatch.setattr(sp, "ROOT", tmp_path)
+        rc = sp._cmd_lint(argparse.Namespace())
+        assert rc == 1
+
+    def test_lint_flags_missing_tier_marker(self, tmp_path: Path, monkeypatch) -> None:
+        # 子技能存在但 frontmatter 无 tier 标记 → FAIL 且指出具体文件
+        skill = tmp_path / "skills" / "yy-clarify"
+        skill.mkdir(parents=True)
+        (skill / "SKILL.md").write_text("---\nname: yy-clarify\n---\nbody\n", encoding="utf-8")
+        refs = tmp_path / "references"
+        refs.mkdir()
+        for ref in ("fallback-strategy.md", "prompt-engineering.md", "model-agent-matrix.md"):
+            (refs / ref).write_text("x", encoding="utf-8")
+        monkeypatch.setattr(sp, "ROOT", tmp_path)
+        rc = sp._cmd_lint(argparse.Namespace())
+        assert rc == 1
+
+
+# ---------------------------------------------------------------------------
 # 7. CLI：scaffold + validate 干跑
 # ---------------------------------------------------------------------------
 class TestCli:

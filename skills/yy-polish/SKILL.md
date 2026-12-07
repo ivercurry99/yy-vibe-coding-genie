@@ -1,6 +1,8 @@
 ---
 name: yy-polish
 description: yy-vibe-coding-genie 阶段 4 子技能：质量打磨去 AI 味——6 项检查清单、打磨原则、设计一致性盘点。由主技能路由进入，也可单独用于给成品去 AI 模板味、统一设计规范。
+tier: 步骤层
+modules: ui-consistency（有界面的项目默认开；纯后端/脚本项目只做文案部分，设计一致性跳过）
 ---
 
 # 子技能：阶段 4 —— 质量打磨（去 AI 味）

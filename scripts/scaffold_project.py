@@ -544,6 +544,39 @@ def _cmd_capabilities(_: argparse.Namespace) -> int:
     return 0
 
 
+SUB_SKILLS: Tuple[str, ...] = ("yy-clarify", "yy-harness", "yy-memory", "yy-dev", "yy-polish")
+GLOBAL_REFS: Tuple[str, ...] = ("fallback-strategy.md", "prompt-engineering.md", "model-agent-matrix.md")
+
+
+def _cmd_lint(_: argparse.Namespace) -> int:
+    """校验本技能仓库结构：子技能齐全、frontmatter 带分层标记、全局参考就位。"""
+    problems: List[str] = []
+    for name in SUB_SKILLS:
+        f = ROOT / "skills" / name / "SKILL.md"
+        if not f.is_file():
+            problems.append(f"缺少 skills/{name}/SKILL.md")
+            continue
+        text = f.read_text(encoding="utf-8")
+        if not text.startswith("---"):
+            problems.append(f"skills/{name}/SKILL.md 缺少 frontmatter")
+            continue
+        fm = text.split("---", 2)[1]
+        if "tier:" not in fm:
+            problems.append(f"skills/{name}/SKILL.md frontmatter 缺少 tier 分层标记")
+        if "modules:" not in fm:
+            problems.append(f"skills/{name}/SKILL.md frontmatter 缺少 modules 标记")
+    for ref in GLOBAL_REFS:
+        if not (ROOT / "references" / ref).is_file():
+            problems.append(f"缺少 references/{ref}")
+    if problems:
+        print("lint → FAIL")
+        for item in problems:
+            print(f"  ✗ {item}")
+        return 1
+    print("lint → PASS（skills/ 五子技能 + tier/modules 分层标记 + references/ 三份全局参考 齐全）")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="scaffold_project", description="yy-vibe-coding-genie · 脚手架 + 校验")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -568,6 +601,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     c = sub.add_parser("capabilities", help="输出 能力→降级方案 矩阵（JSON）")
     c.set_defaults(func=_cmd_capabilities)
+
+    l = sub.add_parser("lint", help="校验本技能仓库结构（子技能 / 分层标记 / 全局参考齐全）")
+    l.set_defaults(func=_cmd_lint)
 
     return p
 

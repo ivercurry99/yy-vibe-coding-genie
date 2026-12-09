@@ -1,7 +1,7 @@
 # yy-vibe-coding-genie
 
 <p align="center">
-  <img src="assets/readme/hero.svg" width="900" alt="终端窗口：scaffold 命令创建 12 个文件，validate 命令 5 项检查全部通过，右侧为生成的目录结构">
+  <img src="assets/readme/hero.svg" width="900" alt="终端窗口：用户输入一句话需求，技能判定智能默认并输出需求确认单；右侧为 skills 目录三层模块结构——核心层门禁与记忆、步骤层澄清实施打磨、插件层按项目自动开关">
 </p>
 
 <p align="center">

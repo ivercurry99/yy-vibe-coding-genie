@@ -167,6 +167,8 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 | [skills/yy-memory/SKILL.md](skills/yy-memory/SKILL.md) | 阶段 2 子技能：进度记忆纪律——同步、恢复、压缩 |
 | [skills/yy-dev/SKILL.md](skills/yy-dev/SKILL.md) | 阶段 3/6 子技能：开发思维、版本管理、部署、重要操作前三问 |
 | [skills/yy-polish/SKILL.md](skills/yy-polish/SKILL.md) | 阶段 4 子技能：去 AI 味 6 项清单与设计一致性盘点 |
+| [references/power-user.md](references/power-user.md) | 进阶：手动姿态、强度三档、环节槽位（用户点名时才读） |
+| [references/harness-extra.md](references/harness-extra.md) | 发版：评审会、四卡点、多模型交叉评审（阶段 5 才读） |
 | [references/fallback-strategy.md](references/fallback-strategy.md) | 全局：能力降级策略 |
 | [references/prompt-engineering.md](references/prompt-engineering.md) | 全局：各阶段结构化 Prompt 模板 |
 | [references/model-agent-matrix.md](references/model-agent-matrix.md) | 全局：模型档位适配矩阵 + 回归红线 + 故障修复 |

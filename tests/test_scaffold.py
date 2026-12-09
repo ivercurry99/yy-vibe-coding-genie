@@ -261,7 +261,7 @@ class TestLint:
         (skill / "SKILL.md").write_text("---\nname: yy-clarify\n---\nbody\n", encoding="utf-8")
         refs = tmp_path / "references"
         refs.mkdir()
-        for ref in ("fallback-strategy.md", "prompt-engineering.md", "model-agent-matrix.md"):
+        for ref in sp.GLOBAL_REFS:
             (refs / ref).write_text("x", encoding="utf-8")
         monkeypatch.setattr(sp, "ROOT", tmp_path)
         rc = sp._cmd_lint(argparse.Namespace())

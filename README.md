@@ -15,6 +15,8 @@
 
 可以装进编程助手当技能用，也可以直接跑命令行脚本。脚本只依赖 Python 标准库。
 
+不熟悉工程流程的人说一句想法就行，全程自动。熟悉 AI 的人可以自己点名阶段、调强度、把某个环节换成自己的技能（见下文「熟悉 AI 的用户怎么用」）。
+
 <p align="center">
   <img src="assets/readme/panorama.svg" width="900" alt="技能全景：一句话需求进入后，经过核心层、步骤层、插件层三层模块和七个阶段，输出可上线的成品；标出用户需要确认的三个环节">
 </p>
@@ -130,6 +132,13 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 
 判断规则：需求里提到网页或界面就开 UI 模块，提到上线或服务器就开部署模块，纯命令行工具不开 UI。结果会写进需求确认单，想改说一句话就行。
 
+## 熟悉 AI 的用户怎么用
+
+- **手动姿态**：直接下指令，不用填项目信息表。可以只跑某一段（「只做需求澄清」「只跑阶段 3 的门禁」），也可以跳步。门禁和越界检查不会因为手动而跳过。
+- **调强度**：快速档（一人兼任角色，测试和越界检查保留）/ 标准档（五角色，默认）/ 严格档（加发版评审会和全量回归）。
+- **换环节**：需求澄清、代码审查、修 bug、收尾治理四个环节可以说「这一环用我的 XX 技能」，证据标准不变，仍要拿到测试结论、diff 或审查报告。
+- **只装一个子技能**：五个子技能各有独立的 frontmatter，只要其中一个环节就用宿主技能市场单独安装，或把 `skills/yy-*/` 对应目录放进技能目录。
+
 ## 多模型 / 多 Agent
 
 核心流程只依赖读写文件、提问、执行命令。其余能力缺失时按等价方案降级，不卡死：
@@ -161,7 +170,7 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 | [references/fallback-strategy.md](references/fallback-strategy.md) | 全局：能力降级策略 |
 | [references/prompt-engineering.md](references/prompt-engineering.md) | 全局：各阶段结构化 Prompt 模板 |
 | [references/model-agent-matrix.md](references/model-agent-matrix.md) | 全局：模型档位适配矩阵 + 回归红线 + 故障修复 |
-| [evals/evals.json](evals/evals.json) | 7 条核心评估用例 |
+| [evals/evals.json](evals/evals.json) | 8 条核心评估用例 |
 
 ## License
 

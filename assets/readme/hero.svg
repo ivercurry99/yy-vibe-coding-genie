@@ -24,9 +24,9 @@
   <line x1="52" y1="212" x2="1148" y2="212" stroke="#30363d" stroke-width="1"/>
 
   <!-- 左：一句话进入 + 智能默认判定 -->
-  <text x="88" y="256" class="mono" font-size="21"><tspan fill="#3fb950">❯</tspan><tspan fill="#e6edf3" xml:space="preserve"> 我想做个人网站，科技感的</tspan></text>
+  <text x="88" y="256" class="mono" font-size="21"><tspan fill="#3fb950">❯</tspan><tspan fill="#e6edf3" xml:space="preserve"> 帮我做个读书笔记工具</tspan></text>
   <text x="88" y="296" class="mono" font-size="18" fill="#8b949e">判定：新项目 → 完整七阶段流程</text>
-  <text x="88" y="336" class="mono" font-size="18"><tspan fill="#3fb950">✓ UI 视觉定稿</tspan><tspan fill="#8b949e" xml:space="preserve">（检测到网页，自动开启）</tspan></text>
+  <text x="88" y="336" class="mono" font-size="18"><tspan fill="#3fb950">✓ UI 视觉定稿</tspan><tspan fill="#8b949e" xml:space="preserve">（有界面，自动开启）</tspan></text>
   <text x="88" y="372" class="mono" font-size="18"><tspan fill="#8b949e">⏸ 部署托管</tspan><tspan fill="#8b949e" xml:space="preserve">（默认本地可用）</tspan><tspan fill="#8b949e" xml:space="preserve">   </tspan><tspan fill="#8b949e">⏸ 发版评审（默认关）</tspan></text>
   <text x="88" y="414" class="mono" font-size="18" fill="#58a6ff">→ 产出需求确认单，等你一句话确认</text>
 

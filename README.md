@@ -11,19 +11,25 @@
   <img src="https://img.shields.io/badge/platform-win%20%7C%20mac%20%7C%20linux-lightgrey" alt="跨平台">
 </p>
 
-说一句「我想做 XX」，它替你把需求聊清、调研开源方案、按五道门禁逐个功能开发，进度可跨会话续做。可装进编程助手，也可命令行运行；脚本只依赖 Python 标准库。
+把一句「帮我做个 XX」变成一个管得住的项目：先聊清需求，再去 GitHub 找能复用的方案，然后一个功能一个功能地做，每个功能过五道门禁。进度写在 PROGRESS.md 里，换个会话能接着做。
 
-- **从一句话到上线**：需求澄清 → GitHub 调研 → 7 份立项文档 → 逐功能过五道门禁 → 部署收尾
-- **智能默认**：做网站自动开 UI 模块，做命令行工具自动关；小白全程无感，进阶一句话自定义
-- **跨会话续做**：进度写进 PROGRESS.md，换个会话说「接着做」就能续
-- **零依赖**：只依赖 Python 标准库，Windows / macOS / Linux 通用
+可以装进编程助手当技能用，也可以直接跑命令行脚本。脚本只依赖 Python 标准库。
+
+<p align="center">
+  <img src="assets/readme/panorama.svg" width="900" alt="技能全景：一句话需求进入后，经过核心层、步骤层、插件层三层模块和七个阶段，输出可上线的成品；标出用户需要确认的三个环节">
+</p>
+
+- 写代码的和测试的不是同一个角色，审查员另查越界改动和五类失控
+- 同一个 bug 连修两次没修好就停下重估，不做第三次同样的尝试
+- 改文案、调样式这类小改动直接改；碰到数据、鉴权、支付就升级成全流程
+- 宿主缺少某项能力时换等价做法，并在回复里写明
 
 ## 实际运行效果
 
 ```text
-$ python scripts/scaffold_project.py scaffold --name my-site \
-    --brief "做个人网站，作为别人了解我的入口" \
-    --modules "文章列表,生活记录,社交按钮" --output ../workspace
+$ python scripts/scaffold_project.py scaffold --name my-notes \
+    --brief "做个读书笔记工具" \
+    --modules "笔记列表,标签筛选,导出 Markdown" --output ../workspace
 
 创建：12 项
   + docs/planning/01-project-charter.md      立项说明
@@ -39,7 +45,7 @@ $ python scripts/scaffold_project.py scaffold --name my-site \
   + phases/04-review.md                      审查员交接
   + PROGRESS.md                              进度记录
 
-$ python scripts/scaffold_project.py validate ../workspace/my-site
+$ python scripts/scaffold_project.py validate ../workspace/my-notes
 
 校验 → PASS
   ✅ 7 份立项文档齐全 — OK
@@ -63,19 +69,19 @@ $ python scripts/scaffold_project.py validate ../workspace/my-site
 
 ## 工作方式
 
-不是每个请求都走全流程：改文案、调样式这类小改动，说明改法后直接改、跑一次相关快测就完事；新项目和正经功能才走完整七阶段。小改动做到一半碰到高风险逻辑（数据、鉴权、支付、删文件）会自动升级走全流程。
+改文案、调样式这类小改动，说明改法后直接改，跑一次相关快测就结束。新项目和新功能才走七阶段。小改动做到一半碰到数据、鉴权、支付、删文件这类逻辑，会停下来升级成全流程。
 
-主技能是一张导航表：七个阶段各配一个子技能文档，做到哪一阶段才读哪一份，不全量加载——弱模型读得动，token 也省。
+主技能文件只放导航。七个阶段各配一份子技能文档，做到哪一阶段读哪一份，不一次全读。
 
-**先聊清需求，再写代码。** 阶段 0 默认在计划模式下进行，不动手实施：
+阶段 0 在计划模式下做，只聊需求、不动手：
 
-1. 进入计划模式，说明「需求确认后才开始写」
-2. 主动调用 `brainstorming` 或 `grill me` 技能澄清需求；宿主没有就**先安装**（`npx skills add obra/superpowers`）再调用
-3. 按核心模块在 GitHub 检索 2-3 个可复用开源项目，结果写进技术选型文档的「复用参考」节
+1. 进入计划模式，说明需求确认后才开始写
+2. 调用 `brainstorming` 或 `grill me` 技能澄清需求；宿主没有就先安装（`npx skills add obra/superpowers`）再调用
+3. 按核心模块在 GitHub 找 2-3 个能复用的开源项目，结果写进技术选型文档的「复用参考」节
 4. 输出《需求确认单》：目标用户、核心价值、功能边界、风格偏好
 5. 用户确认后退出计划模式，进入实施
 
-澄清技能实在装不上、或宿主没有网络能力时，会明确写出降级声明，不会静默跳过。
+澄清技能装不上、或者宿主没有网络时，会在回复里写明用了哪种替代做法，不会跳过不提。
 
 立项 → 骨架 → 迭代。每个功能过五道门禁：
 
@@ -97,11 +103,11 @@ $ python scripts/scaffold_project.py validate ../workspace/my-site
 git clone https://github.com/ivercurry99/yy-vibe-coding-genie.git
 cd yy-vibe-coding-genie
 python scripts/scaffold_project.py scaffold \
-  --name "my-personal-site" \
-  --brief "做个人网站，作为别人了解我的入口" \
-  --modules "文章列表, 生活记录, 社交按钮" \
+  --name "my-notes" \
+  --brief "做个读书笔记工具" \
+  --modules "笔记列表, 标签筛选, 导出 Markdown" \
   --output ../workspace
-python scripts/scaffold_project.py validate ../workspace/my-personal-site
+python scripts/scaffold_project.py validate ../workspace/my-notes
 ```
 
 ### 方式 B · 装进编程助手
@@ -114,9 +120,15 @@ python scripts/scaffold_project.py validate ../workspace/my-personal-site
 
 把 [SKILL.md](./SKILL.md) 交给任意支持读文件的 Agent，按文档执行即可。
 
-## 按需组合（三层模块）
+## 三层模块
 
-技能分三层装载，轻量不浪费：**核心层**（五角色门禁 + 进度记忆）任何项目都启用；**步骤层**（澄清 / 实施 / 打磨）做到哪个阶段读哪份；**插件层**（UI 视觉定稿、部署托管、发版评审）按项目类型自动开关——做命令行小工具就自动不开 UI 模块，小白全程无感，进阶用户一句话即可自定义启停。
+| 层 | 内容 | 何时启用 |
+|---|---|---|
+| 核心层 | 五角色门禁、进度记忆 | 始终启用 |
+| 步骤层 | 需求澄清、实施与收尾、打磨 | 做到该阶段才读对应文档 |
+| 插件层 | UI 视觉定稿、部署托管、发版评审 | 按项目类型判断，可手动关 |
+
+判断规则：需求里提到网页或界面就开 UI 模块，提到上线或服务器就开部署模块，纯命令行工具不开 UI。结果会写进需求确认单，想改说一句话就行。
 
 ## 多模型 / 多 Agent
 
@@ -149,7 +161,7 @@ python scripts/scaffold_project.py validate ../workspace/my-personal-site
 | [references/fallback-strategy.md](references/fallback-strategy.md) | 全局：能力降级策略 |
 | [references/prompt-engineering.md](references/prompt-engineering.md) | 全局：各阶段结构化 Prompt 模板 |
 | [references/model-agent-matrix.md](references/model-agent-matrix.md) | 全局：模型档位适配矩阵 + 回归红线 + 故障修复 |
-| [evals/evals.json](evals/evals.json) | 6 条核心评估用例 |
+| [evals/evals.json](evals/evals.json) | 7 条核心评估用例 |
 
 ## License
 

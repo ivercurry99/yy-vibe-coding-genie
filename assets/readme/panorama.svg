@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="panoTitle panoDesc">
+  <title id="panoTitle">yy-vibe-coding-genie 全景</title>
+  <desc id="panoDesc">一句话需求进入技能后，经过三层模块与七阶段流水线，输出可上线的成品；标出用户需要确认的三个环节。</desc>
+  <style>
+    .sans { font-family: -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', Consolas, 'Courier New', monospace; }
+  </style>
+
+  <defs>
+    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1 L7 4 L1 7 Z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="640" rx="14" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- 第一行：输入到输出 -->
+  <rect x="70" y="40" width="300" height="46" rx="23" fill="#161b22" stroke="#30363d"/>
+  <text x="220" y="69" text-anchor="middle" class="sans" font-size="17" fill="#e6edf3">帮我做个读书笔记工具</text>
+  <path d="M370 63 H448" stroke="#8b949e" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+  <rect x="452" y="40" width="296" height="46" rx="10" fill="#1a2b1f" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="600" y="69" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#3fb950">yy-vibe-coding-genie 接手</text>
+  <path d="M748 63 H826" stroke="#8b949e" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
+  <rect x="830" y="40" width="300" height="46" rx="23" fill="#161b22" stroke="#30363d"/>
+  <text x="980" y="69" text-anchor="middle" class="sans" font-size="17" fill="#e6edf3">成品上线，换会话可续</text>
+
+  <!-- 第二行：三层模块 -->
+  <text x="70" y="135" class="sans" font-size="15" fill="#8b949e">三层模块</text>
+  <rect x="70" y="152" width="340" height="150" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="94" y="186" class="sans" font-size="16" font-weight="600" fill="#3fb950">核心层 · 始终启用</text>
+  <text x="94" y="216" class="mono" font-size="14" fill="#e6edf3">yy-harness　五角色 · 五道门禁</text>
+  <text x="94" y="242" class="mono" font-size="14" fill="#e6edf3">yy-memory　进度写入 PROGRESS.md</text>
+  <text x="94" y="274" class="sans" font-size="13" fill="#8b949e">不询问，不省略</text>
+
+  <rect x="430" y="152" width="340" height="150" rx="10" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+  <text x="454" y="186" class="sans" font-size="16" font-weight="600" fill="#d29922">步骤层 · 做到才读</text>
+  <text x="454" y="216" class="mono" font-size="14" fill="#e6edf3">yy-clarify　聊清需求 + 找开源方案</text>
+  <text x="454" y="242" class="mono" font-size="14" fill="#e6edf3">yy-dev　　 写代码 + 收尾</text>
+  <text x="454" y="268" class="mono" font-size="14" fill="#e6edf3">yy-polish　去掉模板味</text>
+  <text x="454" y="294" class="sans" font-size="13" fill="#8b949e">按阶段加载</text>
+
+  <rect x="790" y="152" width="340" height="150" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="814" y="186" class="sans" font-size="16" font-weight="600" fill="#58a6ff">插件层 · 按项目判断</text>
+  <text x="814" y="216" class="mono" font-size="14" fill="#e6edf3">UI 视觉定稿　有界面就开</text>
+  <text x="814" y="242" class="mono" font-size="14" fill="#e6edf3">部署托管　　 提到上线才开</text>
+  <text x="814" y="268" class="mono" font-size="14" fill="#e6edf3">发版评审会　 默认关</text>
+  <text x="814" y="294" class="sans" font-size="13" fill="#8b949e">自动判断，也可以手动关</text>
+
+  <!-- 第三行：七阶段 -->
+  <text x="70" y="345" class="sans" font-size="15" fill="#8b949e">七阶段 · 每阶段一份子技能文档</text>
+  <g class="sans" font-size="14">
+    <rect x="70" y="364" width="128" height="92" rx="9" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="134" y="396" text-anchor="middle" fill="#3fb950" font-weight="600">0 需求明确</text>
+    <text x="134" y="422" text-anchor="middle" fill="#8b949e" font-size="12">计划模式 + 头脑风暴</text>
+    <text x="134" y="442" text-anchor="middle" fill="#8b949e" font-size="12">GitHub 调研 → 确认单</text>
+
+    <path d="M198 410 H216" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="220" y="364" width="118" height="92" rx="9" fill="#161b22" stroke="#30363d"/>
+    <text x="279" y="396" text-anchor="middle" fill="#e6edf3">1 就位</text>
+    <text x="279" y="422" text-anchor="middle" fill="#8b949e" font-size="12">五角色 · 门禁</text>
+    <text x="279" y="442" text-anchor="middle" fill="#8b949e" font-size="12">派发写清目标边界</text>
+
+    <path d="M338 410 H356" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="360" y="364" width="118" height="92" rx="9" fill="#161b22" stroke="#30363d"/>
+    <text x="419" y="396" text-anchor="middle" fill="#e6edf3">2 记进度</text>
+    <text x="419" y="422" text-anchor="middle" fill="#8b949e" font-size="12">PROGRESS.md</text>
+    <text x="419" y="442" text-anchor="middle" fill="#8b949e" font-size="12">换会话先读它</text>
+
+    <path d="M478 410 H496" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="500" y="364" width="128" height="92" rx="9" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+    <text x="564" y="396" text-anchor="middle" fill="#d29922" font-weight="600">3 实施</text>
+    <text x="564" y="422" text-anchor="middle" fill="#8b949e" font-size="12">一次做一个功能</text>
+    <text x="564" y="442" text-anchor="middle" fill="#8b949e" font-size="12">查越界 · 修不好就停</text>
+
+    <path d="M628 410 H646" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="650" y="364" width="118" height="92" rx="9" fill="#161b22" stroke="#30363d"/>
+    <text x="709" y="396" text-anchor="middle" fill="#e6edf3">4 打磨</text>
+    <text x="709" y="422" text-anchor="middle" fill="#8b949e" font-size="12">去掉模板话</text>
+    <text x="709" y="442" text-anchor="middle" fill="#8b949e" font-size="12">统一色值和间距</text>
+
+    <path d="M768 410 H786" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="790" y="364" width="128" height="92" rx="9" fill="#161b22" stroke="#30363d"/>
+    <text x="854" y="396" text-anchor="middle" fill="#e6edf3">5 发版</text>
+    <text x="854" y="422" text-anchor="middle" fill="#8b949e" font-size="12">四项检查缺一不发</text>
+    <text x="854" y="442" text-anchor="middle" fill="#8b949e" font-size="12">评审会可选</text>
+
+    <path d="M918 410 H936" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ar)"/>
+    <rect x="940" y="364" width="190" height="92" rx="9" fill="#161b22" stroke="#30363d"/>
+    <text x="1035" y="396" text-anchor="middle" fill="#e6edf3">6 部署收尾</text>
+    <text x="1035" y="422" text-anchor="middle" fill="#8b949e" font-size="12">部署前三问</text>
+    <text x="1035" y="442" text-anchor="middle" fill="#8b949e" font-size="12">汇报做了什么、怎么验证</text>
+  </g>
+
+  <!-- 第四行：护栏 -->
+  <rect x="70" y="482" width="1060" height="66" rx="10" fill="#111827" stroke="#30363d"/>
+  <text x="94" y="510" class="sans" font-size="14" fill="#e6edf3">写代码的人不兼测试 · 小改动直接改，碰到数据、鉴权、支付就升级成全流程 · 同一个 bug 连修两次没修好就停下重估</text>
+  <text x="94" y="534" class="sans" font-size="13" fill="#8b949e">宿主缺能力时换等价做法，并在回复里写明用了哪种；没写就等于没做</text>
+
+  <!-- 第五行：数据 -->
+  <text x="70" y="586" class="mono" font-size="14" fill="#8b949e">v1.8.0 · 无第三方依赖 · 39 个单元测试 · CI 3.10 / 3.11 / 3.12 · 7 条评估用例</text>
+  <text x="70" y="612" class="mono" font-size="14" fill="#3fb950">github.com/ivercurry99/yy-vibe-coding-genie</text>
+</svg>

@@ -545,7 +545,13 @@ def _cmd_capabilities(_: argparse.Namespace) -> int:
 
 
 SUB_SKILLS: Tuple[str, ...] = ("yy-clarify", "yy-harness", "yy-memory", "yy-dev", "yy-polish")
-GLOBAL_REFS: Tuple[str, ...] = ("fallback-strategy.md", "prompt-engineering.md", "model-agent-matrix.md")
+GLOBAL_REFS: Tuple[str, ...] = (
+    "fallback-strategy.md",
+    "prompt-engineering.md",
+    "model-agent-matrix.md",
+    "power-user.md",
+    "harness-extra.md",
+)
 
 
 def _cmd_lint(_: argparse.Namespace) -> int:
@@ -573,7 +579,7 @@ def _cmd_lint(_: argparse.Namespace) -> int:
         for item in problems:
             print(f"  ✗ {item}")
         return 1
-    print("lint → PASS（skills/ 五子技能 + tier/modules 分层标记 + references/ 三份全局参考 齐全）")
+    print("lint → PASS（skills/ 五子技能 + tier/modules 分层标记 + references/ 全局参考 齐全）")
     return 0
 
 

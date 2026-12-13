@@ -57,6 +57,9 @@ examples/_scratch/
 tmp/
 temp/
 
+# ============ Local agent memory ============
+.workbuddy/
+
 # ============ Logs ============
 logs/
 *.log

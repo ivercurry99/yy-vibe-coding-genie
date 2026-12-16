@@ -96,7 +96,7 @@ triggers:
 | 多模型 / 多 Agent 降级策略 | [references/fallback-strategy.md](references/fallback-strategy.md) |
 | 结构化 Prompt 模板（弱模型也能走） | [references/prompt-engineering.md](references/prompt-engineering.md) |
 | 模型 & Agent 适配矩阵 + 回归红线 | [references/model-agent-matrix.md](references/model-agent-matrix.md) |
-| UI 先行视觉定稿（用户同意后，阶段 0 内执行） | [skills/yy-ui-webgen/SKILL.md](skills/yy-ui-webgen/SKILL.md)（内嵌自 github.com/ivercurry99/yy-ui-first-webgen） |
+| UI 先行视觉定稿（用户同意后，阶段 0 内执行） | [skills/yy-ui-webgen/SKILL.md](skills/yy-ui-webgen/SKILL.md) |
 
 ## 配套脚本（可选增强，纯流程时也可不跑）
 
@@ -125,6 +125,6 @@ triggers:
 
 ## 版本与作者
 
-- 版本：1.11.0（yy-ui-first-webgen 嵌入为插件层子技能 `skills/yy-ui-webgen/`：项目有 UI 且用户同意才加载，小白不再需要另装仓库；独立版仓库保留同源同版本。版本历史见 GitHub Releases）
+- 版本：1.11.0（新增插件层子技能 `skills/yy-ui-webgen/`：UI 先行视觉定稿——页面结构、效果图锁定、素材拆分、高还原、量化验收；项目有 UI 且用户同意才加载。版本历史见 GitHub Releases）
 - 作者：ivercurry99
 - 协议：MIT

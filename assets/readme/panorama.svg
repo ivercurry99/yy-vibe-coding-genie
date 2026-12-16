@@ -94,9 +94,9 @@
   <!-- 第四行：护栏 -->
   <rect x="70" y="482" width="1060" height="66" rx="10" fill="#111827" stroke="#30363d"/>
   <text x="94" y="510" class="sans" font-size="14" fill="#e6edf3">写代码的人不兼测试 · 小改动直接改，碰到数据、鉴权、支付就升级成全流程 · 同一个 bug 连修两次没修好就停下重估</text>
-  <text x="94" y="534" class="sans" font-size="13" fill="#8b949e">宿主缺能力时换等价做法，并在回复里写明用了哪种；没写就等于没做</text>
+  <text x="94" y="534" class="sans" font-size="13" fill="#8b949e">术语表统一概念命名 · 取舍记录防止重新捡起已放弃的方案 · 宿主缺能力时换等价做法并写明，没写就等于没做</text>
 
   <!-- 第五行：数据 -->
-  <text x="70" y="586" class="mono" font-size="14" fill="#8b949e">v1.9.1 · 无第三方依赖 · 39 个单元测试 · CI 3.10 / 3.11 / 3.12 · 8 条评估用例</text>
+  <text x="70" y="586" class="mono" font-size="14" fill="#8b949e">v1.10.0 · 无第三方依赖 · 39 个单元测试 · CI 3.10 / 3.11 / 3.12 · 8 条评估用例</text>
   <text x="70" y="612" class="mono" font-size="14" fill="#3fb950">github.com/ivercurry99/yy-vibe-coding-genie</text>
 </svg>

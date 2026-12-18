@@ -128,7 +128,7 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 |---|---|---|
 | 核心层 | 五角色门禁、进度记忆 | 始终启用 |
 | 步骤层 | 需求澄清、实施与收尾、打磨 | 做到该阶段才读对应文档 |
-| 插件层 | UI 视觉定稿（yy-ui-webgen）、部署托管、发版评审 | 按项目类型判断，可手动关 |
+| 插件层 | UI 视觉定稿（yy-ui-webgen）、UX 体检（yy-ux-review）、部署托管、发版评审 | 按项目类型判断，可手动关 |
 
 判断规则：需求里提到网页或界面就开 UI 模块，提到上线或服务器就开部署模块，纯命令行工具不开 UI。结果会写进需求确认单，想改说一句话就行。
 
@@ -168,6 +168,7 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 | [skills/yy-dev/SKILL.md](skills/yy-dev/SKILL.md) | 阶段 3/6 子技能：开发思维、版本管理、部署、重要操作前三问 |
 | [skills/yy-polish/SKILL.md](skills/yy-polish/SKILL.md) | 阶段 4 子技能：去 AI 味 6 项清单与设计一致性盘点 |
 | [skills/yy-ui-webgen/SKILL.md](skills/yy-ui-webgen/SKILL.md) | 插件层子技能：UI 先行视觉定稿（页面结构 → 效果图锁定 → 素材拆分 → 高还原 → 量化验收），用户同意才加载 |
+| [skills/yy-ux-review/SKILL.md](skills/yy-ux-review/SKILL.md) | 插件层子技能：UX 体检（沿任务流 10 维度诊断，输出带评级的 HTML 报告），用户同意才加载；也可独立用于审查任意已有产品 |
 | [references/power-user.md](references/power-user.md) | 进阶：手动姿态、强度三档、环节槽位（用户点名时才读） |
 | [references/harness-extra.md](references/harness-extra.md) | 发版：评审会、四卡点、多模型交叉评审（阶段 5 才读） |
 | [references/fallback-strategy.md](references/fallback-strategy.md) | 全局：能力降级策略 |

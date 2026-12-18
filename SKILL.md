@@ -2,7 +2,7 @@
 name: yy-vibe-coding-genie
 description: 可插拔的项目工程流程套件：把一句想法变成管得住的项目——需求澄清、GitHub 找可复用方案、逐功能过五道门禁、进度落盘可跨会话续做。默认全自动，小白说一句就行；熟悉 AI 的用户可手动点名阶段、调强度档位、把环节换成自己的技能。当用户说"帮我做个项目/网站/App""vibe coding""我想做一个XXX"或描述了一个想做的项目但不知从何下手时使用；也用于"只跑需求澄清""过一遍门禁"这类点名某个环节的请求。不要用于单个小功能修改、纯技术咨询、或已有成熟开发流程的团队协作。
 license: MIT
-version: 1.11.0
+version: 1.12.0
 author: ivercurry99
 compatibility: 核心流程只依赖「读写文件、提问、执行命令」三种通用能力，不依赖任何特定 Agent 宿主的专有功能。子智能体、记忆系统、特定技能均为可选增强，缺失时自动降级到等价方案；无论 S/A/B/C 任何模型档位都能跑出稳定结果。
 triggers:
@@ -71,7 +71,7 @@ triggers:
 |---|---|---|
 | **核心层** | 五角色五道门禁（yy-harness）、进度记忆（yy-memory） | 任何项目都启用，不问用户、不省略 |
 | **步骤层** | 需求澄清（yy-clarify）、实施与收尾（yy-dev）、质量打磨（yy-polish） | 做到该阶段才读对应文件 |
-| **插件层** | UI 视觉定稿（yy-ui-webgen）、部署托管、发版评审会 | 按项目类型自动开关（智能默认），用户可一句话关掉 |
+| **插件层** | UI 视觉定稿（yy-ui-webgen）、UX 体检（yy-ux-review）、部署托管、发版评审会 | 按项目类型自动开关（智能默认），用户可一句话关掉 |
 
 **智能默认（自动判断，不追问）**：根据项目信息自动判定插件层——brief 提到网页/界面/前端 → 开 UI 模块；提到部署/上线/服务器 → 开部署模块；纯脚本/命令行工具 → UI 模块默认关。启用的模块在《需求确认单》尾部标一行「已自动启用：XX」，用户不动就按默认走，想改一句话即可。插件层被关掉时在进度文件记一行原因；核心层永远不关。
 
@@ -97,6 +97,7 @@ triggers:
 | 结构化 Prompt 模板（弱模型也能走） | [references/prompt-engineering.md](references/prompt-engineering.md) |
 | 模型 & Agent 适配矩阵 + 回归红线 | [references/model-agent-matrix.md](references/model-agent-matrix.md) |
 | UI 先行视觉定稿（用户同意后，阶段 0 内执行） | [skills/yy-ui-webgen/SKILL.md](skills/yy-ui-webgen/SKILL.md) |
+| UX 体检：10 维度体验审查 + HTML 报告（用户同意后，阶段 4/6 内执行；也接受独立审查请求） | [skills/yy-ux-review/SKILL.md](skills/yy-ux-review/SKILL.md) |
 
 ## 配套脚本（可选增强，纯流程时也可不跑）
 
@@ -125,6 +126,6 @@ triggers:
 
 ## 版本与作者
 
-- 版本：1.11.0（新增插件层子技能 `skills/yy-ui-webgen/`：UI 先行视觉定稿——页面结构、效果图锁定、素材拆分、高还原、量化验收；项目有 UI 且用户同意才加载。版本历史见 GitHub Releases）
+- 版本：1.12.0（新增插件层子技能 `skills/yy-ux-review/`：UX 体检——沿任务流 10 维度诊断，输出带评级的 HTML 报告；阶段 4/6 用户同意才加载，也接受独立审查请求不走七阶段。版本历史见 GitHub Releases）
 - 作者：ivercurry99
 - 协议：MIT

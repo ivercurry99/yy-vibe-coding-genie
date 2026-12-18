@@ -42,4 +42,4 @@ modules: ui-consistency（有界面的项目默认开；纯后端/脚本项目�
 
 ## 衔接（下一步）
 
-打磨清单全过 → 问用户「是否需要发版评审会？」（阶段 5，见 [`references/harness-extra.md`](../../references/harness-extra.md)）；评审通过或跳过 → 按 [`yy-dev/SKILL.md`](../yy-dev/SKILL.md) 部署收尾。
+打磨清单全过 → 问用户「要不要跑一遍 UX 体检？」（要 → 读 [`skills/yy-ux-review/SKILL.md`](../yy-ux-review/SKILL.md)，报告交用户决定修哪些，修复项回 yy-harness 门禁执行；不要 → 跳过）→ 问用户「是否需要发版评审会？」（阶段 5，见 [`references/harness-extra.md`](../../references/harness-extra.md)）；评审通过或跳过 → 按 [`yy-dev/SKILL.md`](../yy-dev/SKILL.md) 部署收尾。

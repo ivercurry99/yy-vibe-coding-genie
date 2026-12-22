@@ -97,6 +97,6 @@
   <text x="94" y="534" class="sans" font-size="13" fill="#8b949e">术语表统一概念命名 · 取舍记录防止重新捡起已放弃的方案 · 宿主缺能力时换等价做法并写明，没写就等于没做</text>
 
   <!-- 第五行：数据 -->
-  <text x="70" y="586" class="mono" font-size="14" fill="#8b949e">v1.10.0 · 无第三方依赖 · 39 个单元测试 · CI 3.10 / 3.11 / 3.12 · 8 条评估用例</text>
+  <text x="70" y="586" class="mono" font-size="14" fill="#8b949e">v1.12.0 · 无第三方依赖 · 39 个单元测试 · CI 3.10 / 3.11 / 3.12 · 8 条评估用例</text>
   <text x="70" y="612" class="mono" font-size="14" fill="#3fb950">github.com/ivercurry99/yy-vibe-coding-genie</text>
 </svg>

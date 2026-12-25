@@ -38,7 +38,7 @@ compatibility: 核心流程只依赖「读写文件、提问、执行命令」�
 
 ### 阶段 B：设计体系锚定 + UI 设计提示词 + 效果图锁定（设计师视角）
 
-1. **设计体系锚定（先于一切视觉决定）**：按项目类型智能默认选 1-2 套官方设计规范（个人网站/移动端 → Apple HIG + Material Design 3；SaaS/数据看板 → IBM Carbon + Ant Design；效率工具/协作软件 → Microsoft Fluent 2 + Atlassian），现场读官方文档提取间距刻度、栅格、断点、字号层级、组件规格，**在项目根目录生成 DESIGN.md**。禁止凭感觉发明间距和字号——一切数值从体系刻度取。速查表与 DESIGN.md 模板见 [references/design-systems.md](references/design-systems.md)；用户想换体系随时可换。
+1. **设计体系锚定（先于一切视觉决定）**：按项目类型智能默认选 1-2 套官方设计规范（个人网站/移动端 → Apple HIG + Material Design 3；SaaS/数据看板 → IBM Carbon + Ant Design；效率工具/协作软件 → Microsoft Fluent 2 + Atlassian），从 [references/design-systems.md](references/design-systems.md) 取六家已核实的关键数值（间距刻度、栅格、断点、触控目标），**在项目根目录生成 DESIGN.md**。禁止凭感觉发明间距和字号——一切数值从体系刻度取；速查表没覆盖的细节（字号表/圆角/阴影）才读官方文档补齐并注明。用户想换体系随时可换。
 2. 以「多年经验 UI/UX 设计师」身份，把页面结构转成 **具体化的 UI 提示词**（从 DESIGN.md 的 tokens 出发）。模板见 [references/ui-prompt-template.md](references/ui-prompt-template.md)。
    - 铁律：**禁止空泛词**（"高级""科技感""有设计感"），必须拆到颜色、深/浅色、布局、Banner 形态、卡片形状、按钮风格、字体层级、内容宽度、装饰元素。
 3. 生成第一版 UI 图（无生图能力 → 降级为文字版设计规格书，见 [references/assets-and-degradation.md](references/assets-and-degradation.md) §3）。

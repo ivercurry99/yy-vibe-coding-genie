@@ -167,7 +167,7 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 | [skills/yy-memory/SKILL.md](skills/yy-memory/SKILL.md) | 阶段 2 子技能：进度记忆纪律——同步、恢复、压缩 |
 | [skills/yy-dev/SKILL.md](skills/yy-dev/SKILL.md) | 阶段 3/6 子技能：开发思维、版本管理、部署、重要操作前三问 |
 | [skills/yy-polish/SKILL.md](skills/yy-polish/SKILL.md) | 阶段 4 子技能：去 AI 味 6 项清单与设计一致性盘点 |
-| [skills/yy-ui-webgen/SKILL.md](skills/yy-ui-webgen/SKILL.md) | 插件层子技能：UI 先行视觉定稿（页面结构 → 效果图锁定 → 素材拆分 → 高还原 → 量化验收），用户同意才加载 |
+| [skills/yy-ui-webgen/SKILL.md](skills/yy-ui-webgen/SKILL.md) | 插件层子技能：UI 先行视觉定稿（设计体系锚定生成 DESIGN.md → 效果图锁定 → 素材拆分 → 高还原 → 量化验收），用户同意才加载 |
 | [skills/yy-ux-review/SKILL.md](skills/yy-ux-review/SKILL.md) | 插件层子技能：UX 体检（沿任务流 10 维度诊断，输出带评级的 HTML 报告），用户同意才加载；也可独立用于审查任意已有产品 |
 | [references/power-user.md](references/power-user.md) | 进阶：手动姿态、强度三档、环节槽位（用户点名时才读） |
 | [references/harness-extra.md](references/harness-extra.md) | 发版：评审会、四卡点、多模型交叉评审（阶段 5 才读） |

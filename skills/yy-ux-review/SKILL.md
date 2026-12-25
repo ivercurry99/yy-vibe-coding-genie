@@ -57,7 +57,7 @@ triggers:
 
 **必须先读 [references/dimensions.md](references/dimensions.md)**，里面有每个维度的判断标准、检查清单和典型反例。
 
-对任务流的每个环节，逐项过 10 个维度，每个维度打 1-5 分（评分规则见 [references/methodology.md](references/methodology.md)）。发现问题时立即记录：
+对任务流的每个环节，逐项过 10 个维度，每个维度打 1-5 分（评分规则见 [references/methodology.md](references/methodology.md)）。项目根目录有 DESIGN.md 时，**一致维度的判断以它为基准**，违例条目可直接作为证据引用。发现问题时立即记录：
 
 - **位置**：哪个环节、哪个界面、哪个元素
 - **维度**：属于哪个维度（可多标）

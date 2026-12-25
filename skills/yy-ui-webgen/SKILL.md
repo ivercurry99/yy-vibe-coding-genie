@@ -36,14 +36,15 @@ compatibility: 核心流程只依赖「读写文件、提问、执行命令」�
 
 **停止条件**：用户确认《页面结构单》（含技术栈）后才进入阶段 B。想法粗糙时用合理默认值补齐并声明假设，不反复追问。
 
-### 阶段 B：UI 设计提示词 + 效果图锁定（设计师视角）
+### 阶段 B：设计体系锚定 + UI 设计提示词 + 效果图锁定（设计师视角）
 
-1. 以「多年经验 UI/UX 设计师」身份，把页面结构转成 **具体化的 UI 提示词**。模板见 [references/ui-prompt-template.md](references/ui-prompt-template.md)。
+1. **设计体系锚定（先于一切视觉决定）**：按项目类型智能默认选 1-2 套官方设计规范（个人网站/移动端 → Apple HIG + Material Design 3；SaaS/数据看板 → IBM Carbon + Ant Design；效率工具/协作软件 → Microsoft Fluent 2 + Atlassian），现场读官方文档提取间距刻度、栅格、断点、字号层级、组件规格，**在项目根目录生成 DESIGN.md**。禁止凭感觉发明间距和字号——一切数值从体系刻度取。速查表与 DESIGN.md 模板见 [references/design-systems.md](references/design-systems.md)；用户想换体系随时可换。
+2. 以「多年经验 UI/UX 设计师」身份，把页面结构转成 **具体化的 UI 提示词**（从 DESIGN.md 的 tokens 出发）。模板见 [references/ui-prompt-template.md](references/ui-prompt-template.md)。
    - 铁律：**禁止空泛词**（"高级""科技感""有设计感"），必须拆到颜色、深/浅色、布局、Banner 形态、卡片形状、按钮风格、字体层级、内容宽度、装饰元素。
-2. 生成第一版 UI 图（无生图能力 → 降级为文字版设计规格书，见 [references/assets-and-degradation.md](references/assets-and-degradation.md) §3）。
-3. **多轮锁定**：第一版只看方向——布局、配色、视觉层级对不对。每轮修正指令必须具体（"Banner 增加机械结构感和异形卡片"而不是"再好看一点"）。
-4. **锁定 = 用户明确确认**。没确认就继续调，确认后才进入阶段 C。
-5. **多页面项目先锁共享层**：导航栏、页脚、配色体系、组件规格（卡片/按钮）在首页 UI 里一次定死并最先确认；其余页面复用共享层，只画各自的内容区。共享层没锁定前不画次级页面。
+3. 生成第一版 UI 图（无生图能力 → 降级为文字版设计规格书，见 [references/assets-and-degradation.md](references/assets-and-degradation.md) §3）。
+4. **多轮锁定**：第一版只看方向——布局、配色、视觉层级对不对。每轮修正指令必须具体（"Banner 增加机械结构感和异形卡片"而不是"再好看一点"）。
+5. **锁定 = 用户明确确认**。没确认就继续调，确认后才进入阶段 C。
+6. **多页面项目先锁共享层**：导航栏、页脚、配色体系、组件规格（卡片/按钮）在首页 UI 里一次定死并最先确认；其余页面复用共享层，只画各自的内容区。共享层没锁定前不画次级页面。
 
 ### 阶段 C：拆分视觉素材
 
@@ -91,12 +92,13 @@ compatibility: 核心流程只依赖「读写文件、提问、执行命令」�
 
 ## 资源导航
 
-| 需要什么 | 读哪里 |
+| 何时用 | 读哪里 |
 |---------|--------|
-| UI 设计提示词模板 + 修正指令写法 | [references/ui-prompt-template.md](references/ui-prompt-template.md) |
+| 阶段 B 第 1 步：设计体系锚定 + DESIGN.md 模板 | [references/design-systems.md](references/design-systems.md) |
+| 阶段 B 第 2 步：UI 设计提示词模板 + 修正指令写法 | [references/ui-prompt-template.md](references/ui-prompt-template.md) |
 | 素材拆分判断标准 + 降级细节 | [references/assets-and-degradation.md](references/assets-and-degradation.md) |
 | 验收截图方法 + 偏差判定表 + 多页面验收 | [references/ui-acceptance.md](references/ui-acceptance.md) |
 
 ## 下一步
 
-视觉定稿完成 → 回到主流程：把 UI 图/规格书 + 素材清单作为开发输入，按 [`skills/yy-harness/SKILL.md`](../yy-harness/SKILL.md)（阶段 1 就位）继续；阶段 4 打磨时设计一致性盘点以本技能锁定的设计为准。
+视觉定稿完成 → 回到主流程：把 DESIGN.md（体系）+ UI 图/规格书（版式）+ 素材清单作为开发输入，按 [`skills/yy-harness/SKILL.md`](../yy-harness/SKILL.md)（阶段 1 就位）继续；阶段 4 打磨时设计一致性盘点以 DESIGN.md 为基准巡检。

@@ -2,7 +2,7 @@
 name: yy-vibe-coding-genie
 description: 可插拔的项目工程流程套件：把一句想法变成管得住的项目——需求澄清、GitHub 找可复用方案、逐功能过五道门禁、进度落盘可跨会话续做。默认全自动，小白说一句就行；熟悉 AI 的用户可手动点名阶段、调强度档位、把环节换成自己的技能。当用户说"帮我做个项目/网站/App""vibe coding""我想做一个XXX"或描述了一个想做的项目但不知从何下手时使用；也用于"只跑需求澄清""过一遍门禁"这类点名某个环节的请求。不要用于单个小功能修改、纯技术咨询、或已有成熟开发流程的团队协作。
 license: MIT
-version: 1.12.0
+version: 1.13.0
 author: ivercurry99
 compatibility: 核心流程只依赖「读写文件、提问、执行命令」三种通用能力，不依赖任何特定 Agent 宿主的专有功能。子智能体、记忆系统、特定技能均为可选增强，缺失时自动降级到等价方案；无论 S/A/B/C 任何模型档位都能跑出稳定结果。
 triggers:
@@ -126,6 +126,6 @@ triggers:
 
 ## 版本与作者
 
-- 版本：1.12.0（新增插件层子技能 `skills/yy-ux-review/`：UX 体检——沿任务流 10 维度诊断，输出带评级的 HTML 报告；阶段 4/6 用户同意才加载，也接受独立审查请求不走七阶段。版本历史见 GitHub Releases）
+- 版本：1.13.0（UI 流程新增「设计体系锚定」：阶段 B 第一步按项目类型智能默认选 1-2 套大厂官方设计规范（Apple HIG / Material 3 / Fluent 2 / Carbon / Atlassian / Ant），提取间距刻度、栅格、断点、tokens 生成项目根 DESIGN.md；阶段 4 设计一致性盘点升级为对照 DESIGN.md 巡检；UX 体检一致维度以 DESIGN.md 为基准。版本历史见 GitHub Releases）
 - 作者：ivercurry99
 - 协议：MIT

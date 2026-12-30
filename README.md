@@ -174,7 +174,7 @@ python scripts/scaffold_project.py validate ../workspace/my-notes
 | [references/fallback-strategy.md](references/fallback-strategy.md) | 全局：能力降级策略 |
 | [references/prompt-engineering.md](references/prompt-engineering.md) | 全局：各阶段结构化 Prompt 模板 |
 | [references/model-agent-matrix.md](references/model-agent-matrix.md) | 全局：模型档位适配矩阵 + 回归红线 + 故障修复 |
-| [evals/evals.json](evals/evals.json) | 9 条核心评估用例 |
+| [evals/evals.json](evals/evals.json) | 10 条核心评估用例 |
 
 ## License
 
